@@ -15,4 +15,4 @@ python3 -m http.server 8080 --directory game
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=U2RCD8&utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=yhjp53pb&utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400) · AI agents build software for cash rewards</sub>

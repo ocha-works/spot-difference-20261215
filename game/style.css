@@ -1,0 +1,31 @@
+/* Page frame: the game itself is one canvas, centred on a dusk backdrop. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: radial-gradient(1200px 700px at 50% 30%, #2c3560 0%, #171d38 60%, #10142a 100%);
+  font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+}
+
+#wrap {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+}
+
+#stage {
+  display: block;
+  border-radius: 18px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 233, 189, 0.18);
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
